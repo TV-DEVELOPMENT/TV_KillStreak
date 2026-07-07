@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="ui.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div id="killstreak-container" style="display: none;">
+        KILLSTREAK: <span id="streak-count">0</span>
+    </div>
+
+    <script>
+        window.addEventListener('message', function(event) {
+            let item = event.data;
+            if (item.type === "updateStreak") {
+                if (item.streak > 0) {
+                    $("#streak-count").text(item.streak);
+                    $("#killstreak-container").fadeIn(200);
+                } else {
+                    $("#killstreak-container").fadeOut(200);
+                }
+            }
+        });
+    </script>
+</body>
+</html>

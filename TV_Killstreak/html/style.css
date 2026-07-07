@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    user-select: none;
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+#killstreak-container {
+    position: absolute;
+    top: 5%;
+    left: 50%;
+    transform: translate(-50%, 0);
+    color: #9b00ff;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000, 0px 0px 10px rgba(155, 0, 255, 0.8);
+    letter-spacing: 2px;
+    text-align: center;
+}
